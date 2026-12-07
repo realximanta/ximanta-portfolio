@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0a0a0b">
+
+  <title>Ximanta — Himanta Bhuyan · Independent Developer</title>
+  <meta name="description" content="Ximanta (Himanta Bhuyan) is a self-taught developer from Kaziranga, Assam, building privacy-first Android apps, backend systems, Telegram bots and developer tools.">
+  <link rel="canonical" href="https://www.ximanta.xyz/">
+
+  <!-- Open Graph / Twitter. No preview image is referenced because none is published. -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ximanta — Himanta Bhuyan · Independent Developer">
+  <meta property="og:description" content="Privacy-first Android apps, backend systems, Telegram bots and developer tools. Building in public from Assam, India.">
+  <meta property="og:url" content="https://www.ximanta.xyz/">
+  <meta property="og:site_name" content="Ximanta">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ximanta — Himanta Bhuyan · Independent Developer">
+  <meta name="twitter:description" content="Privacy-first Android apps, backend systems, Telegram bots and developer tools. Building in public from Assam, India.">
+  <meta name="twitter:creator" content="@realximanta">
+
+  <!-- Inline SVG favicon — no extra file required. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0b'/%3E%3Cpath d='M16 16 L48 48 M48 16 L16 48' stroke='%23c8ff4d' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Himanta Bhuyan",
+    "alternateName": "Ximanta",
+    "url": "https://www.ximanta.xyz/",
+    "email": "mailto:realximanta@gmail.com",
+    "jobTitle": "Independent Developer",
+    "description": "Self-taught developer building privacy-first Android apps, backend systems, Telegram bots and developer tools.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kaziranga",
+      "addressRegion": "Assam",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://github.com/realximanta",
+      "https://instagram.com/iximanta",
+      "https://x.com/realximanta"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor-dot"></span>
+    <span class="cursor-ring"></span>
+  </div>
+
+  <!-- Opening sequence -->
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <p class="loader-label">Initializing workspace</p>
+      <div class="loader-track"><div class="loader-bar" id="loader-progress"></div></div>
+      <div class="loader-meta">
+        <span id="loader-percent">00</span>
+        <span>XIMANTA / 2026</span>
+      </div>
+    </div>
+    <button class="intro-skip" id="intro-skip" type="button">Skip intro</button>
+  </div>
+
+  <div class="intro-wordmark" id="intro-wordmark" aria-hidden="true">
+    <div class="intro-mark">
+      <span>X</span><span>I</span><span>M</span><span>A</span><span>N</span><span>T</span><span>A</span>
+    </div>
+    <p class="intro-sub">Independent developer · Assam, India</p>
+  </div>
+
+  <!-- Signature 3D artifact. Decorative; a static SVG fallback exists. -->
+  <canvas id="artifact-canvas" aria-hidden="true"></canvas>
+  <div class="artifact-fallback" id="artifact-fallback" hidden aria-hidden="true">
+    <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="currentColor" stroke-width="1.1" opacity=".7">
+        <path d="M210 58 322 122 322 250 210 314 98 250 98 122Z"/>
+        <path d="M210 92 288 136 288 236 210 280 132 236 132 136Z"/>
+        <circle cx="210" cy="186" r="54"/>
+        <circle cx="210" cy="186" r="26"/>
+        <path d="M210 92v188M132 136l156 100M288 136 132 236"/>
+        <path d="M98 122 58 186l40 64M322 122l40 64-40 64"/>
+      </g>
+      <g fill="#c8ff4d">
+        <circle cx="210" cy="186" r="7"/>
+        <circle cx="210" cy="92" r="3"/>
+        <circle cx="288" cy="136" r="3"/>
+        <circle cx="288" cy="236" r="3"/>
+        <circle cx="210" cy="280" r="3"/>
+        <circle cx="132" cy="236" r="3"/>
+        <circle cx="132" cy="136" r="3"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#hero" aria-label="Ximanta home">XIMANTA<span class="wordmark-dot">.</span></a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#toolkit">Toolkit</a>
+        <a class="nav-link" href="#activity">Activity</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-link" href="https://github.com/realximanta" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77 5.44 5.44 0 0 0 3.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme" aria-pressed="false">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu-inner">
+      <nav class="mobile-nav" aria-label="Mobile">
+        <a class="mobile-link" href="#work"><span>01</span>Work</a>
+        <a class="mobile-link" href="#about"><span>02</span>About</a>
+        <a class="mobile-link" href="#toolkit"><span>03</span>Toolkit</a>
+        <a class="mobile-link" href="#activity"><span>04</span>Activity</a>
+        <a class="mobile-link" href="#contact"><span>05</span>Contact</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <a href="https://github.com/realximanta" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://x.com/realximanta" target="_blank" rel="noopener noreferrer">X ↗</a>
+        <a href="https://instagram.com/iximanta" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- 01 / HERO -->
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-container">
+        <div class="hero-top">
+          <p class="eyebrow">Independent developer · Kaziranga, Assam</p>
+          <p class="hero-index mono">PORTFOLIO / 2026</p>
+        </div>
+
+        <div class="hero-center">
+          <h1 class="hero-title split" id="hero-title">XIMANTA</h1>
+          <p class="hero-annotation mono">SELF-TAUGHT · BUILDING IN PUBLIC</p>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-copy" data-reveal>
+            <p class="hero-lead">I build privacy-first Android apps, small backend systems and tools that remove friction from everyday work.</p>
+            <p class="hero-sub">Nine shipped projects across Android, backend and developer tooling. One music app in progress. Based in Assam, India.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work" data-magnetic>
+                Explore selected work
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="button button-ghost" href="https://github.com/realximanta" target="_blank" rel="noopener noreferrer" data-magnetic>
+                GitHub
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-meta" data-reveal>
+            <div class="meta-row"><span class="mono">Focus</span><span>Android · APIs · automation</span></div>
+            <div class="meta-row"><span class="mono">Projects</span><span>09 shipped / 01 in progress</span></div>
+            <div class="meta-row"><span class="mono">Currently</span><span>Building Xurify</span></div>
+            <div class="meta-row"><span class="mono">Email</span><a href="mailto:realximanta@gmail.com">realximanta@gmail.com</a></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / WORK -->
+    <section class="section work-section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-number mono">02 / WORK</span>
+          <div>
+            <h2 class="section-title split" id="work-title">Selected work</h2>
+            <p class="section-intro">Projects I have designed, built, broken and rebuilt. Descriptions come from the repositories themselves.</p>
+          </div>
+        </header>
+
+        <!-- Featured Xurify -->
+        <article class="feature-xurify" data-reveal>
+          <div class="xurify-visual" aria-hidden="true">
+            <div class="orbit orbit-a"></div>
+            <div class="orbit orbit-b"></div>
+            <div class="orbit orbit-c"></div>
+            <div class="equalizer">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="xurify-mark mono">X / 01</span>
+          </div>
+          <div class="xurify-content">
+            <p class="feature-kicker mono">Featured · In progress</p>
+            <h3 class="feature-title">Xurify</h3>
+            <p class="feature-desc">A music application I am building slowly and in the open — a place to work through playback, library structure and a visual language for sound.</p>
+            <p class="feature-note">There is no public repository yet. It will appear on GitHub first.</p>
+            <div class="feature-footer">
+              <ul class="tag-list">
+                <li>Android</li><li>Audio</li><li>In progress</li>
+              </ul>
+              <button class="text-link" type="button" data-project-open="xurify">Project notes <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project list -->
+        <div class="project-list" aria-label="Project list">
+          <article class="project" data-project="daymark">
+            <span class="project-number mono">01</span>
+            <div class="project-main">
+              <h3 class="project-title"><button type="button" data-project-open="daymark">Daymark</button></h3>
+              <p class="project-desc">An offline-first Android journal for nine kinds of daily notes. Local SQLite first, optional sync to a private GitHub repository through a small Express backend. Groq formats entries as Markdown without changing facts.</p>
+              <ul class="tag-list"><li>Kotlin</li><li>SQLite</li><li>Node.js</li><li>Express</li><li>Groq</li></ul>
+            </div>
+            <div class="project-meta">
+              <span class="mono">Android · Full stack</span>
+              <div class="project-links">
+                <a href="https://github.com/realximanta/daymark" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <button type="button" data-project-open="daymark">Details</button>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="18" y="18" width="204" height="124" rx="6" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M18 50h204" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M48 18v124M192 18v124" stroke="currentColor" stroke-width=".7" opacity=".5"/>
+                <g fill="currentColor" opacity=".75">
+                  <rect x="34" y="66" width="38" height="4"/><rect x="34" y="82" width="26" height="4"/><rect x="34" y="98" width="32" height="4"/>
+                  <rect x="84" y="66" width="42" height="4"/><rect x="84" y="82" width="30" height="4"/>
+                  <rect x="142" y="66" width="34" height="4"/><rect x="142" y="82" width="44" height="4"/><rect x="142" y="98" width="22" height="4"/>
+                </g>
+                <circle cx="206" cy="34" r="7" fill="#c8ff4d"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="project" data-project="fampay">
+            <span class="project-number mono">02</span>
+            <div class="project-main">
+              <h3 class="project-title"><button type="button" data-project-open="fampay">FamPay Autopay</button></h3>
+              <p class="project-desc">Automated UPI payment verification for FamApp without a gateway, webhook or manual reconciliation. A Go backend issues fingerprinted QR amounts; a Cloudflare Worker reads FamApp emails, validates SPF/DKIM/DMARC and stores HMAC-signed records in KV.</p>
+              <ul class="tag-list"><li>Go</li><li>Cloudflare Workers</li><li>KV</li><li>OAuth</li></ul>
+            </div>
+            <div class="project-meta">
+              <span class="mono">Full stack</span>
+              <div class="project-links">
+                <a href="https://github.com/realximanta/fampay-autopay" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://auto-payment.ximanta.xyz" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <button type="button" data-project-open="fampay">Details</button>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g stroke="currentColor" stroke-width="1.2">
+                  <rect x="28" y="28" width="184" height="104" rx="8"/>
+                  <path d="M28 56h184"/>
+                  <path d="M56 78h44M56 94h68M56 110h30"/>
+                </g>
+                <g fill="#c8ff4d">
+                  <rect x="148" y="72" width="10" height="10"/><rect x="164" y="72" width="10" height="10"/><rect x="180" y="72" width="10" height="10"/>
+                  <rect x="148" y="88" width="10" height="10"/><rect x="180" y="88" width="10" height="10"/>
+                  <rect x="148" y="104" width="10" height="10"/><rect x="164" y="104" width="10" height="10"/><rect x="180" y="104" width="10" height="10"/>
+                </g>
+              </svg>
+            </div>
+          </article>
+
+          <article class="project" data-project="pdfhelper">
+            <span class="project-number mono">03</span>
+            <div class="project-main">
+              <h3 class="project-title"><button type="button" data-project-open="pdfhelper">PDF Helper</button></h3>
+              <p class="project-desc">An Android PDF toolbox that never requests the internet permission. Merge, split, rotate, convert, watermark and password-protect documents entirely on-device with Jetpack Compose and PDFBox-Android.</p>
+              <ul class="tag-list"><li>Kotlin</li><li>Compose</li><li>PDFBox-Android</li><li>Material 3</li></ul>
+            </div>
+            <div class="project-meta">
+              <span class="mono">Android</span>
+              <div class="project-links">
+                <a href="https://github.com/realximanta/PDF-helper" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://pdf-app.ximanta.xyz" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <button type="button" data-project-open="pdfhelper">Details</button>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g stroke="currentColor" stroke-width="1.2">
+                  <path d="M66 44h78l26 26v58H66z"/>
+                  <path d="M144 44v26h26"/>
+                  <path d="M82 84h58M82 98h48M82 112h34"/>
+                </g>
+                <rect x="118" y="58" width="56" height="70" rx="3" stroke="#c8ff4d" stroke-width="1.2" opacity=".8"/>
+                <path d="M132 76h28M132 88h20" stroke="#c8ff4d" stroke-width="1.2" opacity=".8"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="project" data-project="jdsg">
+            <span class="project-number mono">04</span>
+            <div class="project-main">
+              <h3 class="project-title"><button type="button" data-project-open="jdsg">JDSG College Portal</button></h3>
+              <p class="project-desc">A college portal combining a native Android app and responsive web interface for notices and student profiles. A Go API and Python scraper connect the clients to college information.</p>
+              <ul class="tag-list"><li>Kotlin</li><li>Compose</li><li>Go</li><li>Python</li><li>Cloudflare</li></ul>
+            </div>
+            <div class="project-meta">
+              <span class="mono">Full stack · Internal</span>
+              <div class="project-links">
+                <button type="button" data-project-open="jdsg">Details</button>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g stroke="currentColor" stroke-width="1.2">
+                  <path d="M120 28 200 62 120 96 40 62z"/>
+                  <path d="M58 74v34c0 12 28 22 62 22s62-10 62-22V74"/>
+                  <path d="M200 62v40"/>
+                </g>
+                <circle cx="120" cy="62" r="6" fill="#c8ff4d"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="project" data-project="daybell">
+            <span class="project-number mono">05</span>
+            <div class="project-main">
+              <h3 class="project-title"><button type="button" data-project-open="daybell">Daybell</button></h3>
+              <p class="project-desc">A calm, offline task reminder for Android. Recurring alarms, advance alerts, snooze and local JSON backup and restore, built on Room and AlarmManager with a Material 3 interface.</p>
+              <ul class="tag-list"><li>Kotlin</li><li>Compose</li><li>Room</li><li>DataStore</li><li>AlarmManager</li></ul>
+            </div>
+            <div class="project-meta">
+              <span class="mono">Android</span>
+              <div class="project-links">
+                <a href="https://github.com/realximanta/daybell" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <button type="button" data-project-open="daybell">Details</button>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M120 34c-30 0-48 22-48 52v20l-10 14h116l-10-14V86c0-30-18-52-48-52z" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M104 126c2 10 8 14 16 14s14-4 16-14" stroke="currentColor" stroke-width="1.3"/>
+                <circle cx="120" cy="86" r="22" stroke="#c8ff4d" stroke-width="1.3"/>
+                <path d="M120 72v16l10 6" stroke="#c8ff4d" stroke-width="1.3"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="project" data-project="cfbot">
+            <span class="project-number mono">06</span>
+            <div class="project-main">
+              <h3 class="project-title"><button type="button" data-project-open="cfbot">CF Telegram Bot</button></h3>
+              <p class="project-desc">A long-polling Telegram bot for Cloudflare DNS. Browse records, create CNAMEs, toggle the proxy and delete with confirmation — a full DNS change in under 1 KB instead of megabytes of dashboard.</p>
+              <ul class="tag-list"><li>Python</li><li>Telegram Bot API</li><li>Cloudflare API</li></ul>
+            </div>
+            <div class="project-meta">
+              <span class="mono">Developer tools</span>
+              <div class="project-links">
+                <a href="https://github.com/realximanta/cf-telegram-bot" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <button type="button" data-project-open="cfbot">Details</button>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M62 98c-12 0-20-8-20-18 0-9 7-16 16-17 2-14 14-24 28-24 12 0 22 7 26 18 4-2 8-3 13-3 13 0 24 11 24 24 0 11-9 20-20 20H62z" stroke="currentColor" stroke-width="1.3"/>
+                <path d="m128 96 50-22-18 48-10-16-22-10z" fill="#c8ff4d"/>
+                <path d="m160 74-18 34" stroke="#0a0a0b" stroke-width="2"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="project" data-project="bannerforge">
+            <span class="project-number mono">07</span>
+            <div class="project-main">
+              <h3 class="project-title"><button type="button" data-project-open="bannerforge">BannerForge</button></h3>
+              <p class="project-desc">A Python package that renders colorful ASCII banners with subtitles in one line. Available on PyPI, with explicit rendering for CI and a custom attribution license.</p>
+              <ul class="tag-list"><li>Python</li><li>PyPI</li><li>cfonts</li><li>Colorama</li></ul>
+            </div>
+            <div class="project-meta">
+              <span class="mono">Developer tools</span>
+              <div class="project-links">
+                <a href="https://github.com/realximanta/bannerforge" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://pypi.org/project/bannerforge/" target="_blank" rel="noopener noreferrer">PyPI ↗</a>
+                <button type="button" data-project-open="bannerforge">Details</button>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g fill="currentColor" opacity=".75">
+                  <rect x="28" y="44" width="22" height="8"/><rect x="58" y="44" width="10" height="8"/><rect x="76" y="44" width="30" height="8"/><rect x="114" y="44" width="12" height="8"/><rect x="134" y="44" width="48" height="8"/>
+                  <rect x="28" y="64" width="10" height="8"/><rect x="46" y="64" width="18" height="8"/><rect x="72" y="64" width="8" height="8"/><rect x="88" y="64" width="34" height="8"/><rect x="130" y="64" width="22" height="8"/><rect x="160" y="64" width="38" height="8"/>
+                  <rect x="28" y="84" width="28" height="8"/><rect x="64" y="84" width="12" height="8"/><rect x="84" y="84" width="8" height="8"/><rect x="100" y="84" width="42" height="8"/><rect x="150" y="84" width="18" height="8"/>
+                </g>
+                <rect x="28" y="108" width="160" height="2" fill="#c8ff4d"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="project" data-project="deepseek">
+            <span class="project-number mono">08</span>
+            <div class="project-main">
+              <h3 class="project-title"><button type="button" data-project-open="deepseek">DeepSeek Backup</button></h3>
+              <p class="project-desc">A Python utility that archives every DeepSeek chat into its own text file, with timestamps, start times and chronological ordering. No browser automation at runtime — it talks to DeepSeek’s own API.</p>
+              <ul class="tag-list"><li>Python</li><li>HTTP</li><li>Text archives</li></ul>
+            </div>
+            <div class="project-meta">
+              <span class="mono">Developer tools</span>
+              <div class="project-links">
+                <a href="https://github.com/realximanta/deepseek-backup" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <button type="button" data-project-open="deepseek">Details</button>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g stroke="currentColor" stroke-width="1.2">
+                  <path d="M44 46h94a16 16 0 0 1 16 16v26a16 16 0 0 1-16 16H78l-20 16v-16H44a16 16 0 0 1-16-16V62a16 16 0 0 1 16-16z"/>
+                  <path d="M60 70h58M60 84h40"/>
+                </g>
+                <rect x="150" y="84" width="54" height="46" rx="4" stroke="#c8ff4d" stroke-width="1.2"/>
+                <path d="M164 98h26M164 108h18M164 118h22" stroke="#c8ff4d" stroke-width="1.2"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="project" data-project="reelvault">
+            <span class="project-number mono">09</span>
+            <div class="project-main">
+              <h3 class="project-title"><button type="button" data-project-open="reelvault">ReelVault</button></h3>
+              <p class="project-desc">An Android utility for keeping local copies of Instagram videos you have permission to save. No scraping, no sign-in, no backend; it checks link formats and works with Android’s share sheet and file pickers.</p>
+              <ul class="tag-list"><li>Kotlin</li><li>Android</li><li>MediaStore</li></ul>
+            </div>
+            <div class="project-meta">
+              <span class="mono">Android</span>
+              <div class="project-links">
+                <a href="https://github.com/realximanta/reelvault" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <button type="button" data-project-open="reelvault">Details</button>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="42" y="30" width="156" height="100" rx="10" stroke="currentColor" stroke-width="1.3"/>
+                <circle cx="120" cy="80" r="26" stroke="currentColor" stroke-width="1.3"/>
+                <path d="m114 68 18 12-18 12z" fill="#c8ff4d"/>
+                <path d="M60 44v72M180 44v72" stroke="currentColor" stroke-width=".8" opacity=".45"/>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / ABOUT -->
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <header class="section-head section-head-stacked" data-reveal>
+          <span class="section-number mono">03 / ABOUT</span>
+          <h2 class="section-title split" id="about-title">Not a résumé.<br>A trajectory.</h2>
+        </header>
+
+        <div class="about-body" data-reveal>
+          <p class="about-lead">I’m Himanta Bhuyan — Ximanta online. I grew up in Kaziranga, Assam, and started building software because I kept finding small problems that deserved better tools.</p>
+          <p>My work sits between Android, backend services and the web. I like offline-first storage, APIs that do one job well, and interfaces that don’t make people think. Most of what I know came from breaking builds, reading documentation and rebuilding the same feature until it made sense.</p>
+          <p>I’m self-taught. I’m not pretending to be a senior engineer with a decade of war stories. I’m a developer in motion — shipping small things, documenting the failures and trying to make the next version less fragile.</p>
+          <p>Away from code, I’m interested in automation, security and privacy, and the way good tools disappear into a workflow. I speak Assamese, Hindi and English.</p>
+
+          <div class="about-stats">
+            <div class="about-stat"><strong>09</strong><span>shipped projects</span></div>
+            <div class="about-stat"><strong>03</strong><span>platforms</span></div>
+            <div class="about-stat"><strong>01</strong><span>music app in progress</span></div>
+          </div>
+        </div>
+
+        <blockquote class="about-quote" data-reveal>
+          <p>“I don’t just learn technologies. I build things with them.”</p>
+          <cite>— the working philosophy</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 04 / TOOLKIT -->
+    <section class="section toolkit-section" id="toolkit" aria-labelledby="toolkit-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-number mono">04 / TOOLKIT</span>
+          <div>
+            <h2 class="section-title split" id="toolkit-title">Systems & tools</h2>
+            <p class="section-intro">Technologies used in the projects above and in this portfolio. No percentage bars, no invented proficiency scores.</p>
+          </div>
+        </header>
+
+        <div class="toolkit-grid">
+          <section class="toolkit-group" data-reveal>
+            <h3 class="toolkit-title mono">Languages</h3>
+            <ul class="tech-list">
+              <li class="tech"><img src="https://cdn.simpleicons.org/kotlin/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Kotlin</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/python/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Python</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/go/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Go</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/javascript/a3a19a" alt="" width="18" height="18" loading="lazy"><span>JavaScript</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/typescript/a3a19a" alt="" width="18" height="18" loading="lazy"><span>TypeScript</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/html5/a3a19a" alt="" width="18" height="18" loading="lazy"><span>HTML / CSS</span></li>
+            </ul>
+          </section>
+
+          <section class="toolkit-group" data-reveal>
+            <h3 class="toolkit-title mono">Frontend</h3>
+            <ul class="tech-list">
+              <li class="tech"><img src="https://cdn.simpleicons.org/jetpackcompose/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Jetpack Compose</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/materialdesign/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Material 3</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/react/a3a19a" alt="" width="18" height="18" loading="lazy"><span>React</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>Semantic HTML</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>Responsive CSS</span></li>
+            </ul>
+          </section>
+
+          <section class="toolkit-group" data-reveal>
+            <h3 class="toolkit-title mono">Android</h3>
+            <ul class="tech-list">
+              <li class="tech"><img src="https://cdn.simpleicons.org/android/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Android SDK</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/kotlin/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Kotlin</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/sqlite/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Room / SQLite</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>DataStore</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>AlarmManager</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>PDFBox-Android</span></li>
+            </ul>
+          </section>
+
+          <section class="toolkit-group" data-reveal>
+            <h3 class="toolkit-title mono">Backend & APIs</h3>
+            <ul class="tech-list">
+              <li class="tech"><img src="https://cdn.simpleicons.org/nodedotjs/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Node.js</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/express/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Express</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/go/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Go</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/cloudflare/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Cloudflare Workers</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/telegram/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Telegram Bot API</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>OAuth · REST · Groq</span></li>
+            </ul>
+          </section>
+
+          <section class="toolkit-group" data-reveal>
+            <h3 class="toolkit-title mono">Development tools</h3>
+            <ul class="tech-list">
+              <li class="tech"><img src="https://cdn.simpleicons.org/git/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Git</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/github/a3a19a" alt="" width="18" height="18" loading="lazy"><span>GitHub</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/githubactions/a3a19a" alt="" width="18" height="18" loading="lazy"><span>GitHub Actions</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/docker/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Docker</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/ffmpeg/a3a19a" alt="" width="18" height="18" loading="lazy"><span>FFmpeg</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/gradle/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Gradle</span></li>
+            </ul>
+          </section>
+
+          <section class="toolkit-group" data-reveal>
+            <h3 class="toolkit-title mono">Deployment & infra</h3>
+            <ul class="tech-list">
+              <li class="tech"><img src="https://cdn.simpleicons.org/cloudflare/a3a19a" alt="" width="18" height="18" loading="lazy"><span>Cloudflare</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>Cloudflare KV</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>Render</span></li>
+              <li class="tech"><img src="https://cdn.simpleicons.org/pypi/a3a19a" alt="" width="18" height="18" loading="lazy"><span>PyPI</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>GitHub Releases</span></li>
+              <li class="tech"><span class="tech-mono">+</span><span>Linux</span></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / ACTIVITY -->
+    <section class="section activity-section" id="activity" aria-labelledby="activity-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-number mono">05 / ACTIVITY</span>
+          <div>
+            <h2 class="section-title split" id="activity-title">Building in public</h2>
+            <p class="section-intro">Live public data from <a href="https://github.com/realximanta" target="_blank" rel="noopener noreferrer">@realximanta</a>. If GitHub is unavailable, the page still works.</p>
+          </div>
+        </header>
+
+        <div class="activity-stats" id="github-stats" aria-live="polite">
+          <div class="stat-card skeleton-card"><span></span><strong></strong><small></small></div>
+          <div class="stat-card skeleton-card"><span></span><strong></strong><small></small></div>
+          <div class="stat-card skeleton-card"><span></span><strong></strong><small></small></div>
+          <div class="stat-card skeleton-card"><span></span><strong></strong><small></small></div>
+        </div>
+
+        <p class="status-line" id="github-status" role="status" aria-live="polite">Fetching public GitHub data…</p>
+
+        <div class="activity-grid">
+          <div class="activity-panel" data-reveal>
+            <div class="panel-head">
+              <h3>Language distribution</h3>
+              <span class="mono">BY REPOSITORY COUNT</span>
+            </div>
+            <div class="language-bars" id="language-bars">
+              <div class="skeleton skeleton-line"></div>
+              <div class="skeleton skeleton-line"></div>
+              <div class="skeleton skeleton-line"></div>
+            </div>
+          </div>
+
+          <div class="activity-panel" data-reveal>
+            <div class="panel-head">
+              <h3>Recently updated</h3>
+              <span class="mono">PUBLIC REPOS</span>
+            </div>
+            <ul class="recent-repos" id="recent-repos">
+              <li class="skeleton skeleton-row"></li>
+              <li class="skeleton skeleton-row"></li>
+              <li class="skeleton skeleton-row"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / PHILOSOPHY -->
+    <section class="section philosophy-section" id="philosophy" aria-labelledby="philosophy-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-number mono">06 / PHILOSOPHY</span>
+          <div>
+            <h2 class="section-title split" id="philosophy-title">How I build</h2>
+            <p class="section-intro">Six rules I keep coming back to. They are not slogans; they are corrections.</p>
+          </div>
+        </header>
+
+        <ol class="philosophy-list">
+          <li data-reveal><span class="philosophy-index mono">01</span><div><h3>Useful beats impressive.</h3><p>A tool that removes one small daily irritation is worth more than a demo that only looks good in a screenshot.</p></div></li>
+          <li data-reveal><span class="philosophy-index mono">02</span><div><h3>Privacy is an architecture decision.</h3><p>If an app does not need the internet permission, it should not have it. Local-first storage and explicit sync are design choices, not marketing lines.</p></div></li>
+          <li data-reveal><span class="philosophy-index mono">03</span><div><h3>Build in public, learn in public.</h3><p>Repositories, release notes and honest READMEs are part of the work. Documenting the failure makes the next attempt cheaper.</p></div></li>
+          <li data-reveal><span class="philosophy-index mono">04</span><div><h3>Finish the small thing.</h3><p>Small shipped tools teach more than large unfinished architectures. Ship, use it, then improve the part that actually hurts.</p></div></li>
+          <li data-reveal><span class="philosophy-index mono">05</span><div><h3>Read the error.</h3><p>Most bugs are honest. The stack trace usually knows more than the guess. Slow down, read it, verify the assumption.</p></div></li>
+          <li data-reveal><span class="philosophy-index mono">06</span><div><h3>Attention is part of the interface.</h3><p>Motion, spacing and language should reduce effort. If an animation or a word does not help someone understand the product, remove it.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 07 / CONTACT -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-container">
+        <header class="section-head section-head-stacked" data-reveal>
+          <span class="section-number mono">07 / CONTACT</span>
+          <h2 class="section-title split" id="contact-title">Let’s make something useful.</h2>
+        </header>
+
+        <div class="contact-body" data-reveal>
+          <p class="contact-lead">Have a problem worth solving, a collaboration in mind, or just want to compare notes on Android and automation? Email is the best way to reach me.</p>
+
+          <div class="contact-email-row">
+            <a class="contact-email" href="mailto:realximanta@gmail.com">realximanta@gmail.com</a>
+            <button class="copy-button" type="button" data-copy-email="realximanta@gmail.com" aria-label="Copy email address">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <span data-copy-label>Copy</span>
+            </button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+
+          <div class="contact-grid">
+            <a class="contact-card" href="https://github.com/realximanta" target="_blank" rel="noopener noreferrer">
+              <span class="mono">GitHub</span><strong>realximanta</strong><span aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-card" href="https://x.com/realximanta" target="_blank" rel="noopener noreferrer">
+              <span class="mono">X</span><strong>@realximanta</strong><span aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-card" href="https://instagram.com/iximanta" target="_blank" rel="noopener noreferrer">
+              <span class="mono">Instagram</span><strong>@iximanta</strong><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <p class="contact-note">Based in Kaziranga, Assam, India. Open to conversations about Android, automation and tools that make everyday work lighter.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="wordmark">XIMANTA<span class="wordmark-dot">.</span></span>
+        <p class="mono">Independent developer · Assam, India</p>
+      </div>
+      <div class="footer-meta">
+        <span>© <span data-year>2026</span> Himanta Bhuyan</span>
+        <span class="mono">Built with Three.js, GSAP &amp; static files</span>
+      </div>
+      <div class="footer-actions">
+        <a href="https://github.com/realximanta" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://x.com/realximanta" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://instagram.com/iximanta" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <button class="back-to-top" id="back-to-top" type="button">
+          Back to top
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible project detail dialog -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <p class="dialog-kicker mono" id="dialog-kicker">Project</p>
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Close project details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <h2 class="dialog-title" id="dialog-title">Project title</h2>
+      <div class="dialog-body" id="dialog-body"></div>
+      <ul class="tag-list dialog-tags" id="dialog-tags"></ul>
+      <div class="dialog-links" id="dialog-links"></div>
+    </div>
+  </dialog>
+
+  <!-- Animation & interaction libraries. Pinned versions. -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+
+  <!-- Three.js is loaded lazily inside script.js. The import map resolves addons. -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
